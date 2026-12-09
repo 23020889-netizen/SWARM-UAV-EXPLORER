@@ -1,0 +1,15 @@
+﻿field,unit,definition
+coverage,fraction,visited free cells / all free cells
+coverage_percent,%,100 * coverage
+steps,joint decisions,one simultaneous action pair per step
+collisions,events,environment events; can exceed episode length
+revisit_count,UAV visit occurrences,sum(2-new_cells); includes stays and blocked moves
+r_sum,reward,sum of env.step rewards; TD learning uses these rewards
+r_episode,reward,r_sum + 300*coverage - 10*collisions - .2*steps; reporting only
+him_activation_rate_percent,%,"per-map 100*HIM calls/steps, then mean across maps; Hybrid only"
+mean_him_recovery_time_ms,ms/call,pooled sum HIM duration / total HIM calls; not time-to-escape
+average_decision_time_ms,ms/decision,"mean of per-map mean decision times; includes DQN and correction, excludes env.step"
+total_inference_time_ms,ms/episode,mean across maps of sum decision durations
+average_candidate_actions_per_recovery,candidates/call,"all 25 enumerated candidates, including rejected unsafe ones"
+average_bfs_searches_per_recovery,searches/call,actual BFS calls; two per safe candidate; no cache
+empty numeric cell,not applicable,undefined ratio or no HIM for this model; never replaced by a fabricated zero

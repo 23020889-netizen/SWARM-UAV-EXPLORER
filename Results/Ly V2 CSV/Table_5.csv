@@ -1,0 +1,6 @@
+﻿metric,dqn,safety,safety_bfs,hybrid
+average_decision_time_ms,0.111444076,0.14636031200000002,0.3872263400000001,0.5834870326888246
+him_activation_rate_percent,,,,44.675769909590656
+average_candidate_actions_per_recovery,,,25.0,25.0
+average_bfs_searches_per_recovery,,,30.169271261720677,34.93441387108933
+total_inference_time_ms,27.861019000000002,36.590078000000005,96.80658499999998,70.631473

@@ -1,0 +1,5 @@
+﻿method,model,checkpoint,n_maps,final_coverage_percent,episode_length,collisions,revisited_cells,accumulated_reward_r_sum,reporting_reward_r_episode,success_rate_percent
+DQN,dqn,final,100,19.557894736842105,250.0,208.23,483.42,-1951.8208421052632,-4025.447157894736,0.0
+DQN + Safety,safety,final,100,46.28421052631578,250.0,0.0,458.03,943.6887368421054,1032.5413684210525,0.0
+DQN + Safety + BFS,safety_bfs,final,100,73.77894736842104,250.0,0.0,431.91,1608.7864210526313,1780.1232631578948,0.0
+Proposed Hybrid DQN,hybrid,final,100,98.98947368421054,118.33,0.0,144.62,3084.46405263158,3357.7664736842103,100.0

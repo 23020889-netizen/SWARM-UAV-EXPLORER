@@ -1,0 +1,5 @@
+﻿method,mean_episode_length,mean_revisit_count,mean_collision_count,him_applicable,him_activation_rate_percent,mean_him_recovery_time_ms
+DQN,250.0,483.42,208.23,0,,
+DQN + Safety,250.0,458.03,0.0,0,,
+DQN + Safety + BFS,250.0,431.91,0.0,0,,
+Proposed Hybrid DQN,118.33,144.62,0.0,1,44.675769909590656,1.0573770448548814

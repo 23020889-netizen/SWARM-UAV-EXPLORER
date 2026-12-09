@@ -1,0 +1,10 @@
+﻿check,passed,detail
+dqn_training,1,800 episodes; 200000 decisions
+safety_training,1,800 episodes; 200000 decisions
+safety_bfs_training,1,800 episodes; 163187 decisions
+hybrid_training,1,800 episodes; 128977 decisions
+dqn_evaluation,1,100 maps and reconciled step trajectories
+safety_evaluation,1,100 maps and reconciled step trajectories
+safety_bfs_evaluation,1,100 maps and reconciled step trajectories
+hybrid_evaluation,1,100 maps and reconciled step trajectories
+csv_bundle_integrity,1,Tables 2/4/5 reconciled; Figure 5 moving averages and manifest hashes match

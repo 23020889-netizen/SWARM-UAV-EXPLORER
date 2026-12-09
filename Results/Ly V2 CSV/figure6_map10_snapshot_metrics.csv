@@ -1,0 +1,5 @@
+﻿label,requested_step,available,model,map_id,step,uav1_x,uav1_y,uav2_x,uav2_y,coverage,coverage_percent,visited_cells,collisions,revisit_count,reward,r_sum,r_episode_so_far,raw_action,joint_action,action_source,unsafe_proposal,stuck_count,safety_override,bfs_guidance,bfs_fallback,hybrid_guidance,him_activated,candidate_actions_evaluated,safe_candidates_scored,bfs_searches,recovery_time_ms,decision_time_ms,exploration_used
+Step 0,0,1,hybrid,10,0,9,6,3,7,0.021052631578947368,2.1052631578947367,2,0,0,0.0,0.0,6.315789473684211,-1,-1,initial,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0
+Step 40,40,1,hybrid,10,40,6,3,5,3,0.6526315789473685,65.26315789473685,62,0,20,-0.5,1507.7894736842106,1695.5789473684213,6,6,dqn,0,0,0,0,0,0,0,0,0,0,0.0,0.1499,0
+Step 80,80,1,hybrid,10,80,6,5,9,5,0.9052631578947369,90.52631578947368,86,0,76,-0.5,2098.9052631578948,2354.484210526316,6,6,dqn,0,3,0,0,0,0,0,0,0,0,0.0,0.0953,0
+Final Step,115,1,hybrid,10,115,7,1,6,1,0.9894736842105263,98.94736842105263,94,0,138,824.9631578947368,3085.11052631579,3358.952631578948,11,18,him_recovery,0,10,0,0,0,0,1,25,23,46,0.8971,1.0029,0

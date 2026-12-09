@@ -1,0 +1,25 @@
+﻿artifact,model,source_csv,data_type
+Table 2,dqn,results/original_drl_100_maps_results.csv,final_checkpoint_test
+Table 4,dqn,results/original_drl_100_maps_results.csv,final_checkpoint_test
+Table 5,dqn,results/table5_dqn_computational_cost_per_map.csv,final_checkpoint_test
+Figure 4,dqn,figure_data/figure4_map10_dqn_trajectory.csv,final_checkpoint_test
+Figure 5,dqn,dqn/train_log.csv,training
+Table 2,safety,results/dqn_safety_100_maps_results.csv,final_checkpoint_test
+Table 4,safety,results/dqn_safety_100_maps_results.csv,final_checkpoint_test
+Table 5,safety,results/table5_safety_computational_cost_per_map.csv,final_checkpoint_test
+Figure 4,safety,figure_data/figure4_map10_dqn_safety_trajectory.csv,final_checkpoint_test
+Figure 5,safety,safety/train_log.csv,training
+Table 2,safety_bfs,results/dqn_safety_bfs_100_maps_results.csv,final_checkpoint_test
+Table 4,safety_bfs,results/dqn_safety_bfs_100_maps_results.csv,final_checkpoint_test
+Table 5,safety_bfs,results/table5_safety_bfs_computational_cost_per_map.csv,final_checkpoint_test
+Figure 4,safety_bfs,figure_data/figure4_map10_dqn_safety_bfs_trajectory.csv,final_checkpoint_test
+Figure 5,safety_bfs,safety_bfs/train_log.csv,training
+Table 2,hybrid,results/hybrid_100_maps_results.csv,final_checkpoint_test
+Table 4,hybrid,results/hybrid_100_maps_results.csv,final_checkpoint_test
+Table 5,hybrid,results/table5_proposed_computational_cost_per_map.csv,final_checkpoint_test
+Figure 4,hybrid,figure_data/figure4_map10_proposed_hybrid_dqn_trajectory.csv,final_checkpoint_test
+Figure 5,hybrid,hybrid/train_log.csv,training
+Figure 5,all_four,Figure_5_data.csv,training_combined_ma20
+Figure 6,hybrid,figure_data/figure6_map10_full_trajectory.csv,final_checkpoint_test
+Figure 6,hybrid,figure_data/figure6_map10_snapshot_metrics.csv,final_checkpoint_test
+Figure 4 and Figure 6,all_four,figure_data/map10_definition.csv,map_definition
